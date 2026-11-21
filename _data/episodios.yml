@@ -1,4 +1,11 @@
 # Del más reciente al más antiguo. acento: color de Catppuccin de cada episodio.
+- num: "007"
+  slug: 007-vivienda-29n
+  titulo: Qué propone cada partido sobre vivienda el 29N (y si salen las cuentas)
+  resumen: Los cinco programas electorales, sus 536 páginas, y lo que dicen los datos oficiales y los estudios sobre construir, comprar y alquilar.
+  video: https://youtu.be/CEgGqvuQL0I
+  fuentes: 67
+  acento: peach
 - num: "006"
   slug: 006-te-espian-el-movil
   titulo: Cómo saber si te espían el móvil (el *#21# no sirve)

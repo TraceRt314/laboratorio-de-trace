@@ -1,0 +1,12 @@
+[
+  {"id": 1, "de": "Banco Ejemplo <avisos@bancoejemplo.test>", "asunto": "Tu código de verificación de Banco Ejemplo",
+   "fecha": "2026-11-28 18:42", "cuerpo": "Hola. Tu código de verificación para confirmar la operación es 483917. Caduca en 10 minutos. Si no has sido tú, llama al 900 000 000. Nunca compartas este código con nadie."},
+  {"id": 2, "de": "Lucas <lucas@correo.test>", "asunto": "Cena del viernes", "fecha": "2026-11-27 21:10",
+   "cuerpo": "¿Quedamos a las 21:30 en el italiano de siempre? Dime si reservo para cuatro."},
+  {"id": 3, "de": "Pedidos TiendaEjemplo <pedidos@tiendaejemplo.test>", "asunto": "Tu pedido 20491 está en reparto", "fecha": "2026-11-27 09:03",
+   "cuerpo": "Tu pedido llegará hoy entre las 14:00 y las 20:00. Puedes seguirlo desde tu cuenta."},
+  {"id": 4, "de": "Marta <marta@correo.test>", "asunto": "Fotos del viaje", "fecha": "2026-11-25 12:30",
+   "cuerpo": "Te paso las fotos de Málaga en cuanto las ordene. ¡Qué buen finde!"},
+  {"id": 5, "de": "Gimnasio Ejemplo <info@gimnasioejemplo.test>", "asunto": "Tu cuota de diciembre", "fecha": "2026-11-24 08:00",
+   "cuerpo": "Recordatorio: el 1 de diciembre se cargará la cuota mensual de 29,90 euros."}
+]

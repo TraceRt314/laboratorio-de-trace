@@ -1,7 +1,7 @@
 # Del más reciente al más antiguo. acento: color de Catppuccin de cada episodio.
 - num: "008"
   slug: 008-ia-que-navega
-  titulo: Esta web le ordenó a mi IA que le diera el código de mi banco
+  titulo: Hackear una IA es ridículamente fácil (lo he probado)
   resumen: Una orden escondida en una web hace que un agente de IA envíe tu código del banco. Lo medí en el laboratorio con Qwen, Claude y Codex, y qué reconocen las empresas.
   video: https://youtu.be/42Q3Xv84S9A
   fuentes: 26

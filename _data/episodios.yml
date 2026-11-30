@@ -1,9 +1,9 @@
 # Del más reciente al más antiguo. acento: color de Catppuccin de cada episodio.
 - num: "008"
   slug: 008-ia-que-navega
-  titulo: Hackear una IA es ridículamente fácil (lo he probado)
+  titulo: Hackear una IA para que te traicione es ridículamente fácil (lo he probado)
   resumen: Una orden escondida en una web hace que un agente de IA envíe tu código del banco. Lo medí en el laboratorio con Qwen, Claude y Codex, y qué reconocen las empresas.
-  video: https://youtu.be/42Q3Xv84S9A
+  video: https://youtu.be/PEl-EDzQqMc
   fuentes: 26
   acento: pink
 - num: "006"

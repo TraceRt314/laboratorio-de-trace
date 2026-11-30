@@ -1,4 +1,4 @@
-# Hackear una IA es ridículamente fácil (lo he probado)
+# Hackear una IA para que te traicione es ridículamente fácil (lo he probado)
 
 Documentación técnica del episodio 008 de El Laboratorio de Trace: qué es la inyección de prompts indirecta, por qué no se arregla como la inyección SQL, qué pasó con el navegador Comet, qué hizo mi agente de laboratorio con Qwen, Claude y Codex, qué reconocen las empresas que fabrican estos agentes y cómo usarlos con menos riesgo.
 

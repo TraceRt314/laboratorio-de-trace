@@ -1,4 +1,11 @@
 # Del más reciente al más antiguo. acento: color de Catppuccin de cada episodio.
+- num: "009"
+  slug: 009-whatsapp-llamada-perdida
+  titulo: Una llamada perdida bastaba para espiar tu WhatsApp. La usaron contra 1.400 móviles
+  resumen: El ataque por llamada de WhatsApp de 2019, el juicio contra NSO Group, un teléfono de juguete con la misma clase de fallo y las tres maneras en que hoy te quitan la cuenta.
+  video: https://youtu.be/ucqaw0Z2Pq8
+  fuentes: 30
+  acento: green
 - num: "008"
   slug: 008-ia-que-navega
   titulo: Hackear una IA para que te traicione es ridículamente fácil (lo he probado)
